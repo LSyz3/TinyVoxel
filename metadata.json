@@ -1,0 +1,6 @@
+{
+  "name": "TinyVoxel",
+  "description": "Ultra-lightweight 3D voxel block building and mining game powered by pure Kotlin and OpenGL ES 2.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

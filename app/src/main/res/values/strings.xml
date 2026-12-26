@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">TinyVoxel</string>
+    <string name="action_break">Kır</string>
+    <string name="action_place">Koy</string>
+    <string name="action_jump">Zıpla</string>
+    <string name="action_reset_world">Dünyayı Yenile</string>
+    <string name="action_toggle_hud">Bilgi</string>
+    <string name="cd_joystick">Hareket joysticki</string>
+    <string name="cd_camera_area">Kamera döndürme alanı</string>
+    <string name="cd_break_button">Seçili bloğu kır</string>
+    <string name="cd_place_button">Blok koy</string>
+    <string name="cd_jump_button">Zıpla</string>
+    <string name="cd_reset_button">Yeni dünya oluştur</string>
+    <string name="cd_info_button">Performans ve koordinat bilgisini aç veya kapat</string>
+    <string name="block_grass">Çimen</string>
+    <string name="block_dirt">Toprak</string>
+    <string name="block_stone">Taş</string>
+    <string name="block_wood">Odun</string>
+    <string name="block_planks">Tahta</string>
+    <string name="block_leaves">Yaprak</string>
+    <string name="block_sand">Kum</string>
+    <string name="block_brick">Tuğla</string>
+    <string name="hud_controls_hint">Sol: Yürü • Sağ: Bak • +: Hedef</string>
+</resources>
